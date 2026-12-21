@@ -1,0 +1,67 @@
+# Hi, I'm Hainlein 👋
+
+I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-printing models** for [**SolidCraft**](https://solidcraft.io/) — clean-room, offline-first, and dual-licensed under **MIT OR Apache-2.0**.
+
+> **1-Click Install:** Open any plugin on **[SolidCraft Workshop](https://workshop.solidcraft.io/u/hainlein)** and click **Open in SolidCraft**, or paste `Hainlein4711/<repo-name>` under **Preferences › Plugins › Install from URL…** in SolidCraft `0.68.0+`.
+
+---
+
+## SolidCraft Plugin Suite
+
+### Importers & Electronics
+| Plugin | What it does | Install / Links |
+|---|---|---|
+| **KiCad PCB Importer** | Open `.kicad_pcb` files directly: `Edge.Cuts` outlines (lines, arcs, circles), drill holes, and 3D component keep-outs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/kicad-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-kicad-import) |
+| **Enclosures** | Split, snap-fit, and DIN-rail electronics housings with vents, M3 heat-set standoffs, and PCB presets | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/enclosures) · [GitHub](https://github.com/Hainlein4711/solidcraft-enclosures) |
+| **Reference Parts** | True-size Pi, Arduino, ESP32, fan, 18650 battery, display, and NEMA stepper placeholders with holes and keep-outs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/reference-parts) · [GitHub](https://github.com/Hainlein4711/solidcraft-reference-parts) |
+| **Rack Maker** | 10-inch and 19-inch 1U–4U homelab panels, Keystone/RJ45/SFP+ cutouts, and Raspberry Pi / SBC trays | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rack-maker) · [GitHub](https://github.com/Hainlein4711/solidcraft-rack-maker) |
+| **Keyboard Plates** | Custom mechanical keyboard switch plates (MX & Choc), stabilizer cutouts, macro pads, and switch testers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/keyboard-plates) · [GitHub](https://github.com/Hainlein4711/solidcraft-keyboard-plates) |
+
+### Workshop, Mounting & Organizers
+| Plugin | What it does | Install / Links |
+|---|---|---|
+| **Wall Mounts** | Unified hooks, clips, and shelves for SKÅDIS, openGrid, Multiconnect, HSW/GOEWS, French cleats, and pegboards | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/wall-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-wall-mounts) |
+| **Tool Inserts** | Shadow-board tool holders, grid/drawer insert blocks, DXF/sketch pockets, finger notches, and label recesses | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/tool-inserts) · [GitHub](https://github.com/Hainlein4711/solidcraft-tool-inserts) |
+| **Brackets** | Corner braces, T-plates, shelf brackets, U-saddles, desk clamps, and 35 mm DIN-rail clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/brackets) · [GitHub](https://github.com/Hainlein4711/solidcraft-brackets) |
+| **Extrusion Kit** | 2020/3030/4040 aluminum extrusion end caps, T-nuts, corner gussets, and cable clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit) · [GitHub](https://github.com/Hainlein4711/solidcraft-extrusion-kit) |
+| **Vac Adapter** | Parametric shop-vac hose couplers, reducers, 45°/90° elbows, and Y-splitters (35–100 mm presets) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/vac-adapter) · [GitHub](https://github.com/Hainlein4711/solidcraft-vac-adapter) |
+
+### FDM, Woodworking & Mechanical
+| Plugin | What it does | Install / Links |
+|---|---|---|
+| **FDM Toolkit** | Printability preflight, heat-set insert bosses, captive nut pockets, bridge/overhang helpers, and knurling | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit) · [GitHub](https://github.com/Hainlein4711/solidcraft-fdm-toolkit) |
+| **FDM Mounts & Hardware** | Keyhole slots, magnet pockets, zip-tie anchors, and 21+ panel cutouts (USB-C, RJ45, XLR, D-Sub, switches) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-fdm-mounts) |
+| **Joinery** | Box joints, through dovetails, dowel joints, and half-laps between boards, plus cut list & CSV export | [GitHub](https://github.com/Hainlein4711/solidcraft-joinery) |
+
+### Hobby & Tabletop
+| Plugin | What it does | Install / Links |
+|---|---|---|
+| **Board Game Inserts** | Parametric card trays by sleeve size, scooped token trays with slide-in lids, and box-splitting planner | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/boardgame-inserts) · [GitHub](https://github.com/Hainlein4711/solidcraft-boardgame-inserts) |
+| **Model Rocketry** | BT-tube Von Kármán & ogive nose cones, fin cans, centering rings, and couplers for 3D printing | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rocketry) · [GitHub](https://github.com/Hainlein4711/solidcraft-rocketry) |
+
+### Non-Planar 3D Printing (ArcWeave)
+| Plugin | What it does | Install / Links |
+|---|---|---|
+| **ArcWeave** | Non-planar top layers, free-strand lattice walls, and 3D curved domes with preflight & viewport preview | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave) · [GitHub](https://github.com/Hainlein4711/arcweave-solidcraft) |
+| **ArcWeave Exporter** | Export non-planar toolpaths as `.gcode`, `.gcode.3mf`, `.awstl`, or volumetric-flow `.awglb` | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export) · [GitHub](https://github.com/Hainlein4711/arcweave-export-solidcraft) |
+| **ArcWeave Core** | Full Rust engine, CLI, Browser Studio, and documentation | [GitHub](https://github.com/Hainlein4711/ArcWeave) |
+
+---
+
+## Free Parametric Showcase Models (`.sc`)
+
+Ready-to-print SolidCraft `.sc` designs generated with these plugins — open and customize every dimension directly in SolidCraft:
+
+- **[10-Inch Homelab Raspberry Pi & Keystone Rack Kit](https://workshop.solidcraft.io/model/hainlein/10-inch-homelab-raspberry-pi-keystone-rack-kit)** *(Rack Maker + Reference Parts)*
+- **[ESP32 DevKit Vented Split Enclosure + Reference Board](https://workshop.solidcraft.io/model/hainlein/esp32-devkit-vented-split-enclosure-reference-board)** *(Enclosures + Reference Parts)*
+- **[SKADIS Shelf, Double Hook & 2x1 Tool Insert Block](https://workshop.solidcraft.io/model/hainlein/skadis-shelf-double-hook-2x1-tool-insert-block)** *(Wall Mounts + Tool Inserts)*
+- **[BT-50 Model Rocket Parts Set (Von Karman + Fin Can)](https://workshop.solidcraft.io/model/hainlein/bt-50-model-rocket-parts-set-von-karman-fin-can)** *(Model Rocketry)*
+- **[35 mm to 50 mm Vacuum Adapter, 45° Elbow & Pipe Clamp](https://workshop.solidcraft.io/model/hainlein/35-mm-to-50-mm-vacuum-adapter-45-elbow-pipe-clamp)** *(Vac Adapter + Brackets)*
+
+---
+
+## Support
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B.svg?logo=ko-fi&logoColor=white)](https://ko-fi.com/hainlein) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00.svg?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/spookyger0)
+
+All plugins are free and open-source (`MIT OR Apache-2.0`). If they save you time or help with your prints, you can optionally support development on [Ko-fi](https://ko-fi.com/hainlein) or [Buy Me a Coffee](https://www.buymeacoffee.com/spookyger0).
