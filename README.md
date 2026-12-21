@@ -12,6 +12,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | Plugin | What it does | Install / Links |
 |---|---|---|
 | **KiCad PCB Importer** | Open `.kicad_pcb` files directly: `Edge.Cuts` outlines (lines, arcs, circles), drill holes, and 3D component keep-outs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/kicad-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-kicad-import) |
+| **KLE Keyboard Plate Importer** | Import Keyboard Layout Editor (`.kle`/`.json`) layouts as Cherry MX or Kailh Choc switch plates with stabilizers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/kle-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-kle-import) |
 | **Enclosures** | Split, snap-fit, and DIN-rail electronics housings with vents, M3 heat-set standoffs, and PCB presets | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/enclosures) · [GitHub](https://github.com/Hainlein4711/solidcraft-enclosures) |
 | **Reference Parts** | True-size Pi, Arduino, ESP32, fan, 18650 battery, display, and NEMA stepper placeholders with holes and keep-outs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/reference-parts) · [GitHub](https://github.com/Hainlein4711/solidcraft-reference-parts) |
 | **Rack Maker** | 10-inch and 19-inch 1U–4U homelab panels, Keystone/RJ45/SFP+ cutouts, and Raspberry Pi / SBC trays | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rack-maker) · [GitHub](https://github.com/Hainlein4711/solidcraft-rack-maker) |
@@ -31,7 +32,8 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 |---|---|---|
 | **FDM Toolkit** | Printability preflight, heat-set insert bosses, captive nut pockets, bridge/overhang helpers, and knurling | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit) · [GitHub](https://github.com/Hainlein4711/solidcraft-fdm-toolkit) |
 | **FDM Mounts & Hardware** | Keyhole slots, magnet pockets, zip-tie anchors, and 21+ panel cutouts (USB-C, RJ45, XLR, D-Sub, switches) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-fdm-mounts) |
-| **Joinery** | Box joints, through dovetails, dowel joints, and half-laps between boards, plus cut list & CSV export | [GitHub](https://github.com/Hainlein4711/solidcraft-joinery) |
+| **Joinery** | Box joints, through dovetails, dowel joints, and half-laps between boards, plus cut list & CSV export | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/joinery) · [GitHub](https://github.com/Hainlein4711/solidcraft-joinery) |
+| **Project Bundle Exporter** | Export multi-part designs as a bundle (`stl/*.stl`, `obj/*.obj`, grouped `BOM.csv`, `PRINT-NOTES.md`, `manifest.json`) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/project-bundle-export) · [GitHub](https://github.com/Hainlein4711/solidcraft-project-bundle-export) |
 
 ### Hobby & Tabletop
 | Plugin | What it does | Install / Links |
