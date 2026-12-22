@@ -14,18 +14,22 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **KiCad PCB Importer** | Open `.kicad_pcb` files directly: `Edge.Cuts` outlines (lines, arcs, circles), drill holes, and 3D component keep-outs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/kicad-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-kicad-import) |
 | **KLE Keyboard Plate Importer** | Import Keyboard Layout Editor (`.kle`/`.json`) layouts as Cherry MX or Kailh Choc switch plates with stabilizers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/kle-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-kle-import) |
 | **OpenSCAD Subset Importer** | Clean-room `.scad` importer: `cube`, `cylinder`/`cone`, `sphere`, `linear_extrude`, transforms, loops, modules, and CSG booleans | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/openscad-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-openscad-import) |
+| **OLED Mockup** | Interactive 128×64 live OLED display mockup (`screen@0.1` + `shaders@0.2`) for 3D model faces and renders | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/oled-mockup) · [GitHub](https://github.com/Hainlein4711/solidcraft-oled-mockup) |
 | **Enclosures** | Split, snap-fit, and DIN-rail electronics housings with vents, M3 heat-set standoffs, and PCB presets | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/enclosures) · [GitHub](https://github.com/Hainlein4711/solidcraft-enclosures) |
 | **Reference Parts** | True-size Pi, Arduino, ESP32, fan, 18650 battery, display, and NEMA stepper placeholders with holes and keep-outs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/reference-parts) · [GitHub](https://github.com/Hainlein4711/solidcraft-reference-parts) |
 | **Rack Maker** | 10-inch and 19-inch 1U–4U homelab panels, Keystone/RJ45/SFP+ cutouts, and Raspberry Pi / SBC trays | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rack-maker) · [GitHub](https://github.com/Hainlein4711/solidcraft-rack-maker) |
 | **Keyboard Plates** | Custom mechanical keyboard switch plates (MX & Choc), stabilizer cutouts, macro pads, and switch testers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/keyboard-plates) · [GitHub](https://github.com/Hainlein4711/solidcraft-keyboard-plates) |
+| **Smart Home Mounts** | Wall tablet frames, tilted mmWave/PIR sensor mounts, EU 60/55 mm flush adapters, and DIN-rail relay carriers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/smarthome-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-smarthome-mounts) |
 
 ### Workshop, Mounting & Organizers
 | Plugin | What it does | Install / Links |
 |---|---|---|
 | **Wall Mounts** | Unified hooks, clips, and shelves for SKÅDIS, openGrid, Multiconnect, HSW/GOEWS, French cleats, and pegboards | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/wall-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-wall-mounts) |
 | **Tool Inserts** | Shadow-board tool holders, grid/drawer insert blocks, DXF/sketch pockets, finger notches, and label recesses | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/tool-inserts) · [GitHub](https://github.com/Hainlein4711/solidcraft-tool-inserts) |
+| **Workshop Jigs** | Radius gauges, drill/dowel guides, System-32/MFT 96 mm templates, 20 mm bench dogs, and 90° clamping squares | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/workshop-jigs) · [GitHub](https://github.com/Hainlein4711/solidcraft-workshop-jigs) |
 | **Brackets** | Corner braces, T-plates, shelf brackets, U-saddles, desk clamps, and 35 mm DIN-rail clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/brackets) · [GitHub](https://github.com/Hainlein4711/solidcraft-brackets) |
-| **Extrusion Kit** | 2020/3030/4040 aluminum extrusion end caps, T-nuts, corner gussets, and cable clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit) · [GitHub](https://github.com/Hainlein4711/solidcraft-extrusion-kit) |
+| **Extrusion Kit** | 2020/3030/4040 aluminum extrusion frames with cut list, end caps, T-nuts, corner gussets, and cable clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit) · [GitHub](https://github.com/Hainlein4711/solidcraft-extrusion-kit) |
+| **Cable Chain** | Printable open-top & closed drag chains, 2020/4040 end mounts, snap crossbars, cable combs, and strain reliefs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/cable-chain) · [GitHub](https://github.com/Hainlein4711/solidcraft-cable-chain) |
 | **Vac Adapter** | Parametric shop-vac hose couplers, reducers, 45°/90° elbows, and Y-splitters (35–100 mm presets) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/vac-adapter) · [GitHub](https://github.com/Hainlein4711/solidcraft-vac-adapter) |
 
 ### FDM, Woodworking & Mechanical
@@ -36,11 +40,17 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Joinery** | Box joints, through dovetails, dowel joints, and half-laps between boards, plus cut list & CSV export | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/joinery) · [GitHub](https://github.com/Hainlein4711/solidcraft-joinery) |
 | **Project Bundle Exporter** | Export multi-part designs as a bundle (`stl/*.stl`, `obj/*.obj`, grouped `BOM.csv`, `PRINT-NOTES.md`, `manifest.json`) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/project-bundle-export) · [GitHub](https://github.com/Hainlein4711/solidcraft-project-bundle-export) |
 
-### Hobby & Tabletop
+### Hobby, Maker Niches & Outdoor
 | Plugin | What it does | Install / Links |
 |---|---|---|
 | **Board Game Inserts** | Parametric card trays by sleeve size, scooped token trays with slide-in lids, and box-splitting planner | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/boardgame-inserts) · [GitHub](https://github.com/Hainlein4711/solidcraft-boardgame-inserts) |
 | **Model Rocketry** | BT-tube Von Kármán & ogive nose cones, fin cans, centering rings, and couplers for 3D printing | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rocketry) · [GitHub](https://github.com/Hainlein4711/solidcraft-rocketry) |
+| **Sim Rig** | VESA 75/100 brackets, wheelbase dash mounts, button-box faceplates, HOTAS/shifter plates, and steering wheel hangers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/sim-rig) · [GitHub](https://github.com/Hainlein4711/solidcraft-sim-rig) |
+| **FPV Parts** | TPU/PETG 30.5/25.5/20 mm stack adapters, action-cam standoff mounts, antenna/GPS pods, camera cages, and arm bumpers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fpv-parts) · [GitHub](https://github.com/Hainlein4711/solidcraft-fpv-parts) |
+| **Camera Rig** | 38 mm Arca-Swiss plates, 15 mm LWS rod clamps, ISO 518 cold shoes, 21 mm NATO rails, and lens filter cases | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/camera-rig) · [GitHub](https://github.com/Hainlein4711/solidcraft-camera-rig) |
+| **Astro Mounts** | Parametric Bahtinov focus masks, Vixen/Losmandy dovetail bars, OTA tube ring clamps, finder cradles, and focuser brackets | [GitHub](https://github.com/Hainlein4711/solidcraft-astro-mounts) |
+| **Bike & Vanlife** | Handlebar out-front mounts, 64 mm bottle cage adapters, Airline/L-track fittings, MOLLE mounts, and tube/cup clamps | [GitHub](https://github.com/Hainlein4711/solidcraft-bike-vanlife) |
+| **Hydro & Aqua** | Glass-rim probe & dosing holders, coral frag plug racks, tapered net cups, NFT/tower pipe collars, and hose rim clips | [GitHub](https://github.com/Hainlein4711/solidcraft-hydro-aqua) |
 
 ### Non-Planar 3D Printing (ArcWeave)
 | Plugin | What it does | Install / Links |
