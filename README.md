@@ -49,8 +49,8 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **FPV Parts** | TPU/PETG 30.5/25.5/20 mm stack adapters, action-cam standoff mounts, antenna/GPS pods, camera cages, and arm bumpers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fpv-parts) · [GitHub](https://github.com/Hainlein4711/solidcraft-fpv-parts) |
 | **Camera Rig** | 38 mm Arca-Swiss plates, 15 mm LWS rod clamps, ISO 518 cold shoes, 21 mm NATO rails, and lens filter cases | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/camera-rig) · [GitHub](https://github.com/Hainlein4711/solidcraft-camera-rig) |
 | **Astro Mounts** | Parametric Bahtinov focus masks, Vixen/Losmandy dovetail bars, OTA tube ring clamps, finder cradles, and focuser brackets | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/astro-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-astro-mounts) |
-| **Bike & Vanlife** | Handlebar out-front mounts, 64 mm bottle cage adapters, Airline/L-track fittings, MOLLE mounts, and tube/cup clamps | [GitHub](https://github.com/Hainlein4711/solidcraft-bike-vanlife) |
-| **Hydro & Aqua** | Glass-rim probe & dosing holders, coral frag plug racks, tapered net cups, NFT/tower pipe collars, and hose rim clips | [GitHub](https://github.com/Hainlein4711/solidcraft-hydro-aqua) |
+| **Bike & Vanlife** | Handlebar out-front mounts, 64 mm bottle cage adapters, Airline/L-track fittings, MOLLE mounts, and tube/cup clamps | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/bike-vanlife) · [GitHub](https://github.com/Hainlein4711/solidcraft-bike-vanlife) |
+| **Hydro & Aqua** | Glass-rim probe & dosing holders, coral frag plug racks, tapered net cups, NFT/tower pipe collars, and hose rim clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/hydro-aqua) · [GitHub](https://github.com/Hainlein4711/solidcraft-hydro-aqua) |
 
 ### Non-Planar 3D Printing (ArcWeave)
 | Plugin | What it does | Install / Links |
