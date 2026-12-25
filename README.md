@@ -20,7 +20,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Rack Maker** | 10-inch and 19-inch 1U–4U homelab panels, Keystone/RJ45/SFP+ cutouts, and Raspberry Pi / SBC trays | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rack-maker) · [GitHub](https://github.com/Hainlein4711/solidcraft-rack-maker) |
 | **Keyboard Plates** | Custom mechanical keyboard switch plates (MX & Choc), stabilizer cutouts, macro pads, and switch testers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/keyboard-plates) · [GitHub](https://github.com/Hainlein4711/solidcraft-keyboard-plates) |
 | **Smart Home Mounts** | Wall tablet frames, tilted mmWave/PIR sensor mounts, EU 60/55 mm flush adapters, and DIN-rail relay carriers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/smarthome-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-smarthome-mounts) |
-| **Fan & Airflow** | Guards, filter frames, cutouts, louvre hoods, slot nozzles and duct adapters for 40 to 140 mm fans | [GitHub](https://github.com/Hainlein4711/solidcraft-fan-airflow) |
+| **Fan & Airflow** | Guards, filter frames, cutouts, louvre hoods, slot nozzles and duct adapters for 40 to 140 mm fans | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fan-airflow) · [GitHub](https://github.com/Hainlein4711/solidcraft-fan-airflow) |
 
 ### Workshop, Mounting & Organizers
 | Plugin | What it does | Install / Links |
