@@ -21,6 +21,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Keyboard Plates** | Custom mechanical keyboard switch plates (MX & Choc), stabilizer cutouts, macro pads, and switch testers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/keyboard-plates) · [GitHub](https://github.com/Hainlein4711/solidcraft-keyboard-plates) |
 | **Smart Home Mounts** | Wall tablet frames, tilted mmWave/PIR sensor mounts, EU 60/55 mm flush adapters, and DIN-rail relay carriers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/smarthome-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-smarthome-mounts) |
 | **Fan & Airflow** | Guards, filter frames, cutouts, louvre hoods, slot nozzles and duct adapters for 40 to 140 mm fans | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fan-airflow) · [GitHub](https://github.com/Hainlein4711/solidcraft-fan-airflow) |
+| **Battery Holders** | AA/AAA/18650/21700 snap holders, slide-lid boxes with switch cutouts, coin cell holders, pack spacers, and TP4056 charger bays | [GitHub](https://github.com/Hainlein4711/solidcraft-battery-holders) |
 
 ### Workshop, Mounting & Organizers
 | Plugin | What it does | Install / Links |
@@ -29,7 +30,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Tool Inserts** | Shadow-board tool holders, grid/drawer insert blocks, DXF/sketch pockets, finger notches, and label recesses | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/tool-inserts) · [GitHub](https://github.com/Hainlein4711/solidcraft-tool-inserts) |
 | **Workshop Jigs** | Drilling templates from a part's own holes, router radius templates, drill guides, System 32 and MFT grids, bench dogs and clamping squares | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/workshop-jigs) · [GitHub](https://github.com/Hainlein4711/solidcraft-workshop-jigs) |
 | **Brackets** | L- and hinged brackets, corner braces, T-plates, shelf brackets, single and double pipe clamps, desk clamps and DIN-rail clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/brackets) · [GitHub](https://github.com/Hainlein4711/solidcraft-brackets) |
-| **Extrusion Kit** | 2020/3030/4040 aluminum extrusion frames with cut list, end caps, T-nuts, corner gussets, and cable clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit) · [GitHub](https://github.com/Hainlein4711/solidcraft-extrusion-kit) |
+| **Extrusion Kit** | 2020/3030/4040 aluminum extrusion frames with printable cut-list sheets, end caps, T-nuts, corner gussets, and cable clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit) · [GitHub](https://github.com/Hainlein4711/solidcraft-extrusion-kit) |
 | **Cable Chain** | Printable open-top & closed drag chains, 2020/4040 end mounts, snap crossbars, cable combs, and strain reliefs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/cable-chain) · [GitHub](https://github.com/Hainlein4711/solidcraft-cable-chain) |
 | **Vac Adapter** | Parametric shop-vac hose couplers, reducers, 45°/90° elbows, and Y-splitters (35–100 mm presets) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/vac-adapter) · [GitHub](https://github.com/Hainlein4711/solidcraft-vac-adapter) |
 
@@ -39,6 +40,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **FDM Toolkit** | Printability preflight, heat-set insert bosses, captive nut pockets, bridge/overhang helpers, and knurling | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit) · [GitHub](https://github.com/Hainlein4711/solidcraft-fdm-toolkit) |
 | **FDM Mounts & Hardware** | Keyhole slots, magnet pockets, zip-tie anchors, and 21+ panel cutouts (USB-C, RJ45, XLR, D-Sub, switches) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-fdm-mounts) |
 | **Joinery** | Box joints, through dovetails, dowel joints, and half-laps between boards, plus cut list & CSV export | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/joinery) · [GitHub](https://github.com/Hainlein4711/solidcraft-joinery) |
+| **Latches & Joints** | Over-center toggle latches, 5-knuckle leaf hinges, fluted M3–M10 thumb knobs, ball-and-socket joints, and quarter-turn cam locks | [GitHub](https://github.com/Hainlein4711/solidcraft-latches-joints) |
 | **Project Bundle Exporter** | Export multi-part designs as a bundle (`stl/*.stl`, `obj/*.obj`, grouped `BOM.csv`, `PRINT-NOTES.md`, `manifest.json`) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/project-bundle-export) · [GitHub](https://github.com/Hainlein4711/solidcraft-project-bundle-export) |
 
 ### Hobby, Maker Niches & Outdoor
@@ -52,6 +54,8 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Astro Mounts** | Parametric Bahtinov focus masks, Vixen/Losmandy dovetail bars, OTA tube ring clamps, finder cradles, and focuser brackets | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/astro-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-astro-mounts) |
 | **Bike & Vanlife** | Handlebar out-front mounts, 64 mm bottle cage adapters, Airline/L-track fittings, MOLLE mounts, and tube/cup clamps | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/bike-vanlife) · [GitHub](https://github.com/Hainlein4711/solidcraft-bike-vanlife) |
 | **Hydro & Aqua** | Glass-rim probe & dosing holders, coral frag plug racks, tapered net cups, NFT/tower pipe collars, and hose rim clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/hydro-aqua) · [GitHub](https://github.com/Hainlein4711/solidcraft-hydro-aqua) |
+| **Propellers & Impellers** | Twisted multi-blade propellers, ducted EDF impellers with bellmouth shrouds, centrifugal blower wheels, and nose spinners | [GitHub](https://github.com/Hainlein4711/solidcraft-propellers) |
+| **Cutters & Stencils** | Cookie cutters, embossing stamps, and bridge-supported stencils from sketches or shapes | [GitHub](https://github.com/Hainlein4711/solidcraft-cutters) |
 
 ### Non-Planar 3D Printing (ArcWeave)
 | Plugin | What it does | Install / Links |
