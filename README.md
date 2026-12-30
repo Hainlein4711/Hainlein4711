@@ -22,6 +22,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Smart Home Mounts** | Wall tablet frames, tilted mmWave/PIR sensor mounts, EU 60/55 mm flush adapters, and DIN-rail relay carriers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/smarthome-mounts) · [GitHub](https://github.com/Hainlein4711/solidcraft-smarthome-mounts) |
 | **Fan & Airflow** | Guards, filter frames, cutouts, louvre hoods, slot nozzles and duct adapters for 40 to 140 mm fans | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fan-airflow) · [GitHub](https://github.com/Hainlein4711/solidcraft-fan-airflow) |
 | **Battery Holders** | AA/AAA/18650/21700 snap holders, slide-lid boxes with switch cutouts, coin cell holders, pack spacers, and TP4056 charger bays | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/battery-holders) · [GitHub](https://github.com/Hainlein4711/solidcraft-battery-holders) |
+| **PCB Enclosure Wizard** | One-click 3D-printable enclosures & trays from any PCB body: auto-detected mounting standoffs, cutouts, vents & snap/screw lids | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/pcb-enclosure) · [GitHub](https://github.com/Hainlein4711/solidcraft-pcb-enclosure) |
 
 ### Workshop, Mounting & Organizers
 | Plugin | What it does | Install / Links |
@@ -42,6 +43,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Joinery** | Box joints, through dovetails, dowel joints, and half-laps between boards, plus cut list & CSV export | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/joinery) · [GitHub](https://github.com/Hainlein4711/solidcraft-joinery) |
 | **Latches & Joints** | Over-center toggle latches, 5-knuckle leaf hinges, fluted M3–M10 thumb knobs, ball-and-socket joints, and quarter-turn cam locks | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/latches-joints) · [GitHub](https://github.com/Hainlein4711/solidcraft-latches-joints) |
 | **Project Bundle Exporter** | Export multi-part designs as a bundle (`stl/*.stl`, `obj/*.obj`, grouped `BOM.csv`, `PRINT-NOTES.md`, `manifest.json`) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/project-bundle-export) · [GitHub](https://github.com/Hainlein4711/solidcraft-project-bundle-export) |
+| **Print Plate Layout** | Multi-plate 3D-print bed nesting for Bambu Lab (`X1/P1/A1/H2S/H2D`), Prusa, Voron, Ender, or custom beds + printable A4 plate sheets | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/plate-layout) · [GitHub](https://github.com/Hainlein4711/solidcraft-plate-layout) |
 
 ### Hobby, Maker Niches & Outdoor
 | Plugin | What it does | Install / Links |
