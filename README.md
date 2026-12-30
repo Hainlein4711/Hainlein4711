@@ -80,6 +80,10 @@ Ready-to-print SolidCraft `.sc` designs generated with these plugins — open an
 - **[18650 Slide-Lid Battery Box, AA Holder & TP4056 Charger Bay Kit](https://workshop.solidcraft.io/model/hainlein/18650-slide-lid-battery-box-aa-holder-tp4056-charger-bay-kit)** *(Battery Holders)*
 - **[64 mm Ducted EDF Impeller, 3-Blade Propeller & Nose Spinner Kit](https://workshop.solidcraft.io/model/hainlein/64-mm-ducted-edf-impeller-3-blade-propeller-nose-spinner-kit)** *(Propellers & Impellers)*
 - **[Over-Center Toggle Latch, 5-Knuckle Hinge, M5 Knob & Ball Joint Set](https://workshop.solidcraft.io/model/hainlein/over-center-toggle-latch-5-knuckle-hinge-m5-knob-ball-joint-set)** *(Latches & Joints)*
+- **[Raspberry Pi Zero 2 W Vented Enclosure & Carrier Tray Kit](https://workshop.solidcraft.io/model/hainlein/raspberry-pi-zero-2-w-vented-enclosure-carrier-tray-kit)** *(PCB Enclosure Wizard + Reference Parts)*
+- **[Multi-Plate 3D Print Bed Layout & Hardware Nesting Kit](https://workshop.solidcraft.io/model/hainlein/multi-plate-3d-print-bed-layout-hardware-nesting-kit)** *(Print Plate Layout + Brackets)*
+- **[2020 Extrusion Corner Frame, Gusset Brackets, End Caps & T-Nut Kit](https://workshop.solidcraft.io/model/hainlein/2020-extrusion-corner-frame-gusset-brackets-end-caps-t-nut-kit)** *(Extrusion Kit)*
+- **[Finger-Joint Storage Box & Through-Dovetail Corner Kit](https://workshop.solidcraft.io/model/hainlein/finger-joint-storage-box-through-dovetail-corner-kit)** *(Joinery)*
 
 ---
 
