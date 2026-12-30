@@ -77,6 +77,9 @@ Ready-to-print SolidCraft `.sc` designs generated with these plugins — open an
 - **[SKADIS Shelf, Double Hook & 2x1 Tool Insert Block](https://workshop.solidcraft.io/model/hainlein/skadis-shelf-double-hook-2x1-tool-insert-block)** *(Wall Mounts + Tool Inserts)*
 - **[BT-50 Model Rocket Parts Set (Von Karman + Fin Can)](https://workshop.solidcraft.io/model/hainlein/bt-50-model-rocket-parts-set-von-karman-fin-can)** *(Model Rocketry)*
 - **[35 mm to 50 mm Vacuum Adapter, 45° Elbow & Pipe Clamp](https://workshop.solidcraft.io/model/hainlein/35-mm-to-50-mm-vacuum-adapter-45-elbow-pipe-clamp)** *(Vac Adapter + Brackets)*
+- **[18650 Slide-Lid Battery Box, AA Holder & TP4056 Charger Bay Kit](https://workshop.solidcraft.io/model/hainlein/18650-slide-lid-battery-box-aa-holder-tp4056-charger-bay-kit)** *(Battery Holders)*
+- **[64 mm Ducted EDF Impeller, 3-Blade Propeller & Nose Spinner Kit](https://workshop.solidcraft.io/model/hainlein/64-mm-ducted-edf-impeller-3-blade-propeller-nose-spinner-kit)** *(Propellers & Impellers)*
+- **[Over-Center Toggle Latch, 5-Knuckle Hinge, M5 Knob & Ball Joint Set](https://workshop.solidcraft.io/model/hainlein/over-center-toggle-latch-5-knuckle-hinge-m5-knob-ball-joint-set)** *(Latches & Joints)*
 
 ---
 
