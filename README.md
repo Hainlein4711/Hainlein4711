@@ -15,6 +15,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **KLE Keyboard Plate Importer** | Import Keyboard Layout Editor (`.kle`/`.json`) layouts as Cherry MX or Kailh Choc switch plates with stabilizers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/kle-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-kle-import) |
 | **OpenSCAD Subset Importer** | Clean-room `.scad` importer: `cube`, `cylinder`/`cone`, `sphere`, `linear_extrude`, transforms, loops, modules, and CSG booleans | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/openscad-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-openscad-import) |
 | **OLED Mockup** | Interactive 128×64 live OLED display mockup (`screen@0.1` + `shaders@0.2`) for 3D model faces and renders | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/oled-mockup) · [GitHub](https://github.com/Hainlein4711/solidcraft-oled-mockup) |
+| **TFT Color Mockup** | Interactive 320×240 full-color TFT live display mockup (`screen@0.1` + `shaders@0.2`) with RGB subpixel WGSL shader, 4 dashboards, and BMP/JSON loading | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/tft-mockup) · [GitHub](https://github.com/Hainlein4711/solidcraft-tft-mockup) |
 | **Enclosures** | Screw, snap-fit, sliding, hinged and DIN-rail electronics boxes with cutouts, cable glands, gasket groove, battery compartment and PCB standoffs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/enclosures) · [GitHub](https://github.com/Hainlein4711/solidcraft-enclosures) |
 | **Reference Parts** | True-size Pi, Arduino, ESP32, fan, 18650 battery, display, and NEMA stepper placeholders with holes and keep-outs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/reference-parts) · [GitHub](https://github.com/Hainlein4711/solidcraft-reference-parts) |
 | **Rack Maker** | 10-inch and 19-inch 1U–12U homelab panels, Keystone/SBC trays, printable A4/Letter BOM, and live **Rack BOM** panel | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rack-maker) · [GitHub](https://github.com/Hainlein4711/solidcraft-rack-maker) |
@@ -50,7 +51,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 ### Hobby, Maker Niches & Outdoor
 | Plugin | What it does | Install / Links |
 |---|---|---|
-| **Board Game Inserts** | Parametric card trays by sleeve size, scooped token trays with slide-in lids, and box-splitting planner | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/boardgame-inserts) · [GitHub](https://github.com/Hainlein4711/solidcraft-boardgame-inserts) |
+| **Board Game Inserts** | Parametric card trays by sleeve size, scooped token trays with slide-in lids, box-splitting planner, and live **Box Layout** panel | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/boardgame-inserts) · [GitHub](https://github.com/Hainlein4711/solidcraft-boardgame-inserts) |
 | **Model Rocketry** | BT-tube Von Kármán & ogive nose cones, fin cans, centering rings, and couplers for 3D printing | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/rocketry) · [GitHub](https://github.com/Hainlein4711/solidcraft-rocketry) |
 | **Sim Rig** | VESA 75/100 brackets, wheelbase dash mounts, button-box faceplates, HOTAS/shifter plates, and steering wheel hangers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/sim-rig) · [GitHub](https://github.com/Hainlein4711/solidcraft-sim-rig) |
 | **FPV Parts** | TPU/PETG 30.5/25.5/20 mm stack adapters, action-cam standoff mounts, antenna/GPS pods, camera cages, and arm bumpers | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fpv-parts) · [GitHub](https://github.com/Hainlein4711/solidcraft-fpv-parts) |
@@ -64,7 +65,7 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 ### Non-Planar 3D Printing (ArcWeave)
 | Plugin | What it does | Install / Links |
 |---|---|---|
-| **ArcWeave** | Non-planar top layers, free-strand lattice walls, and 3D curved domes with preflight & viewport preview | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave) · [GitHub](https://github.com/Hainlein4711/arcweave-solidcraft) |
+| **ArcWeave** | Non-planar top layers, free-strand lattice walls, and 3D curved domes with live **ArcWeave Diagnostics** panel & 3D viewport preview | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave) · [GitHub](https://github.com/Hainlein4711/arcweave-solidcraft) |
 | **ArcWeave Exporter** | Export non-planar toolpaths as `.gcode`, `.gcode.3mf`, `.awstl`, or volumetric-flow `.awglb` | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/arcweave-export) · [GitHub](https://github.com/Hainlein4711/arcweave-export-solidcraft) |
 | **ArcWeave Core** | Full Rust engine, CLI, Browser Studio, and documentation | [GitHub](https://github.com/Hainlein4711/ArcWeave) |
 
