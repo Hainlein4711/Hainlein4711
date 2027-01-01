@@ -24,6 +24,8 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Fan & Airflow** | Guards, filter frames, cutouts, louvre hoods, slot nozzles and duct adapters for 40 to 140 mm fans | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/fan-airflow) · [GitHub](https://github.com/Hainlein4711/solidcraft-fan-airflow) |
 | **Battery Holders** | AA/AAA/18650/21700 snap holders, slide-lid boxes with switch cutouts, coin cell holders, pack spacers, and TP4056 charger bays | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/battery-holders) · [GitHub](https://github.com/Hainlein4711/solidcraft-battery-holders) |
 | **PCB Enclosure Wizard** | One-click 3D-printable enclosures & trays from any PCB body: auto-detected mounting standoffs, cutouts, vents & snap/screw lids | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/pcb-enclosure) · [GitHub](https://github.com/Hainlein4711/solidcraft-pcb-enclosure) |
+| **SVG Vector Importer** | Clean-room `.svg` vector importer with file-aware dimension preview: Bezier curves, arcs, transforms, and nested holes | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/svg-import) · [GitHub](https://github.com/Hainlein4711/solidcraft-svg-import) |
+| **Laser SVG & Cutlist Exporter** | Export kerf-compensated `.svg` laser cut sheets (`#ff0000` cut / `#0000ff` engrave) and material-weighted `.csv` shop cutlists | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/laser-svg-export) · [GitHub](https://github.com/Hainlein4711/solidcraft-laser-svg-export) |
 
 ### Workshop, Mounting & Organizers
 | Plugin | What it does | Install / Links |
@@ -35,6 +37,8 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Extrusion Kit** | `2020`/`3030`/`4040` + `1010`/`1515` extrusion frames with printable A4/US Letter cut-list sheets, live **Extrusion BOM** panel, end caps, T-nuts, and clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit) · [GitHub](https://github.com/Hainlein4711/solidcraft-extrusion-kit) |
 | **Cable Chain** | Printable open-top & closed drag chains, 2020/4040 end mounts, snap crossbars, cable combs, and strain reliefs | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/cable-chain) · [GitHub](https://github.com/Hainlein4711/solidcraft-cable-chain) |
 | **Vac Adapter** | Parametric shop-vac hose couplers, reducers, 45°/90° elbows, and Y-splitters (35–100 mm presets) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/vac-adapter) · [GitHub](https://github.com/Hainlein4711/solidcraft-vac-adapter) |
+| **Drawer & Storage Organizer Planner** | Parametric drawer bin matrices, interlocking divider grids, labeled trays, stackable lids, and live **Drawer Cutlist** panel | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/drawer-planner) · [GitHub](https://github.com/Hainlein4711/solidcraft-drawer-planner) |
+| **Stock Nest & Sheet Layout** | Flat sheet nesting, raw stock envelopes, part schedule plaques, and clearance fit gauges | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/stock-nest) · [GitHub](https://github.com/Hainlein4711/solidcraft-stock-nest) |
 
 ### FDM, Woodworking & Mechanical
 | Plugin | What it does | Install / Links |
@@ -47,6 +51,14 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Gears & Pulleys** | Involute spur gears, GT2/HTD timing pulleys, mating gear racks, split-clamp shaft couplers (metric & US fasteners), and live **Gears & Pulleys** panel | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/gears-pulleys) · [GitHub](https://github.com/Hainlein4711/solidcraft-gears-pulleys) |
 | **Project Bundle Exporter** | Export multi-part designs as a bundle (`stl/*.stl`, `obj/*.obj`, grouped `BOM.csv`, `PRINT-NOTES.md`, `manifest.json`) | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/project-bundle-export) · [GitHub](https://github.com/Hainlein4711/solidcraft-project-bundle-export) |
 | **Print Plate Layout** | Multi-plate 3D-print bed nesting for Bambu Lab (`X1/P1/A1/H2S/H2D`), Prusa, Voron, Ender, or custom beds + live **Plate Layout** panel & A4/US Letter sheets | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/plate-layout) · [GitHub](https://github.com/Hainlein4711/solidcraft-plate-layout) |
+| **Cabinet Doors & Millwork** | Shaker doors, fluted fronts, J-pull slab doors, 35 mm cup hinge pockets, and 32 mm shelf-pin grids | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/cabinet-doors) · [GitHub](https://github.com/Hainlein4711/solidcraft-cabinet-doors) |
+| **Timber Frames & Carcasses** | Cabinet carcasses, timber portal frames with knee braces, slatted furniture benches, and dado/rabbet panels | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/timber-frames) · [GitHub](https://github.com/Hainlein4711/solidcraft-timber-frames) |
+| **Sheet Metal & Laser Tools** | Bend relief notches, tab-and-slot plates, louvered vent panels, and corner gusset plates | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/sheetmetal-tools) · [GitHub](https://github.com/Hainlein4711/solidcraft-sheetmetal-tools) |
+| **Snap-Fits & Print Hinges** | Compliant cantilever snap hooks, surface-aware body attachment, bayonet locks, print-in-place hinges, and split snap pins | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/snap-fits) · [GitHub](https://github.com/Hainlein4711/solidcraft-snap-fits) |
+| **Shaft Couplings & Hubs** | Jaw and spider couplings, 3-part Oldham couplings, split clamping hubs, and shaft collars with live radial-wall feedback | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/couplings) · [GitHub](https://github.com/Hainlein4711/solidcraft-couplings) |
+| **Gaskets, O-Rings & Seals** | Bolted O-ring face-seal flanges, flat gaskets, cable grommets, PG gland cutouts, and surface-aware face O-ring grooves | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/gaskets-seals) · [GitHub](https://github.com/Hainlein4711/solidcraft-gaskets-seals) |
+| **Structural Beam & Stability Calc** | Beam stress/deflection/SF sizer, CG tip-stability analyzer, ribbed brackets, and live **Structural & CG Inspector** panel | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/beam-calc) · [GitHub](https://github.com/Hainlein4711/solidcraft-beam-calc) |
+| **Tolerance Stack & ISO Fit Lab** | ISO 286 hole/shaft fit gauges, 1D worst-case & 3-sigma RSS tolerance stack-up checks, and 5-slot clearance gauges | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/tolerance-fit) · [GitHub](https://github.com/Hainlein4711/solidcraft-tolerance-fit) |
 
 ### Hobby, Maker Niches & Outdoor
 | Plugin | What it does | Install / Links |
@@ -61,6 +73,8 @@ I build open-source **Rust + WebAssembly plugins, importers, and parametric 3D-p
 | **Hydro & Aqua** | Glass-rim probe & dosing holders, coral frag plug racks, tapered net cups, NFT/tower pipe collars, and hose rim clips | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/hydro-aqua) · [GitHub](https://github.com/Hainlein4711/solidcraft-hydro-aqua) |
 | **Propellers & Impellers** | Twisted multi-blade propellers, ducted EDF impellers with bellmouth shrouds, centrifugal blower wheels, and nose spinners | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/propellers) · [GitHub](https://github.com/Hainlein4711/solidcraft-propellers) |
 | **Cutters & Stencils** | Cookie cutters, embossing stamps, and bridge-supported stencils from sketches or shapes | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/cutters) · [GitHub](https://github.com/Hainlein4711/solidcraft-cutters) |
+| **Lightbox Maker** | Backlit LED lightboxes with live LED/power estimation, snap-fit faceplates, raised lettering, and LED clip rails | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/lightbox-maker) · [GitHub](https://github.com/Hainlein4711/solidcraft-lightbox-maker) |
+| **Dials & Scales** | Rotary dial scales, fluted control knobs, linear ruler scales, and meter bezels with live angular/linear pitch feedback | [Workshop](https://workshop.solidcraft.io/plugin/hainlein/dials-scales) · [GitHub](https://github.com/Hainlein4711/solidcraft-dials-scales) |
 
 ### Non-Planar 3D Printing (ArcWeave)
 | Plugin | What it does | Install / Links |
